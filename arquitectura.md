@@ -7,3 +7,6 @@ Descripción de las tecnologías que se usarán (lenguajes de programación, bas
 
 #### **Patrones de diseño:**
 Cualquier patrón arquitectónico o de diseño que se siga (por ejemplo, MVC, Microservicios, etc.).
+
+
+## Cambios
