@@ -1,4 +1,4 @@
-## [Introducción](./Introduccion/Home)
+## [Introducción](./Home)
 ## [Documentación Técnica](./Documentacion-Tecnica)
 - [Introducción - Detalles Técnicos](./Documentacion-Tecnica#introduccion---detalles-tecnicos)
 - [Arquitectura del sistema](./Documentacion-Tecnica#arquitectura-del-sistema)
