@@ -10,5 +10,11 @@
 - [Manejo de errores y excepciones](./Documentacion-Tecnica#manejo-de-errores-y-excepciones)
 - [Plan de implementación](./Documentacion-Tecnica#plan-de-implementación)
 - [Mantenimiento y actualizaciones](./Documentacion-Tecnica#mantenimiento-y-actualizaciones)
-## [Requerimientos funcionales](./Requerimientos-Funcionales/Requerimientos)
-
+## [Requerimientos Funcionales](./Requerimientos-Funcionales)
+- [Introducción](./Requerimientos-Funcionales#introduccion)
+- [Descripción del sistema](./Requerimientos-Funcionales#descripcion-del-sistema)
+- [Requerimientos Funcionales](./Requerimientos-Funcionales#requerimientos-funcionales)
+- [Requerimientos no funcionales](./Requerimientos-Funcionales#requerimientos-no-funcionales)
+- [Restricciones](./Requerimientos-Funcionales#restricciones)
+- [Validación y pruebas](./Requerimientos-Funcionales#validacion-y-pruebas)
+- [Cronograma de implementación](./Requerimientos-Funcionales#cronograma-de-implementacion)
