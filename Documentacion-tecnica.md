@@ -1,5 +1,5 @@
 # Documentacion Tecnica
-## Introducción - Detalles Técnicos
+## Introducción
 #### **Objetivo del documento:**
 Explicación del propósito y uso del documento de detalles técnicos.
 
