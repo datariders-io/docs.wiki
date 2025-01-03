@@ -1,3 +1,3 @@
-[Introducción](./Home)
-[Documentacion Tecnica](./Documentacion-Tecnica)
-[Requerimientos funcionales](./Requerimientos-funcionales)
+## [Introducción](./Home)
+## [Documentacion Tecnica](./Documentacion-Tecnica)
+## [Requerimientos funcionales](./Requerimientos-funcionales)
