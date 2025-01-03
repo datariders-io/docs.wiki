@@ -13,3 +13,16 @@ Consideraciones sobre la facilidad de uso, accesibilidad, interfaces gráficas, 
 
 ### **Mantenimiento:**
 Requerimientos para el mantenimiento y actualización del sistema a largo plazo.
+## Restricciones
+### **Restricciones tecnológicas:**
+Herramientas, lenguajes o plataformas que deben o no deben utilizarse.
+
+### **Limitaciones legales o normativas:**
+Legislación, regulaciones o estándares que deban cumplirse.
+
+## Validación y pruebas
+### **Criterios de aceptación:**
+Cómo se validará que el sistema cumple con los requisitos funcionales.
+
+### **Casos de prueba:**
+Ejemplos de pruebas que se ejecutarán para garantizar el cumplimiento de los requerimientos.
