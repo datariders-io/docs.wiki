@@ -1,6 +1,6 @@
 ## [Introducción](./Home)
 ## [Documentacion Tecnica](./Documentacion-Tecnica)
-- [Arquitectura](./arquitectura)
-- [Base de datos](./database)
+- [Arquitectura](./documentacion_tecnica/arquitectura)
+- [Base de datos](./documentacion_tecnica/database)
 ## [Requerimientos funcionales](./Requerimientos-funcionales)
 ## [Test](./test/test)
