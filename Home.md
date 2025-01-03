@@ -7,15 +7,15 @@ Este espacio está dedicado a la documentación completa del proyecto. Aquí pod
 ### [Introducción](./Home)
 - Propósito general de la documentación y visión del proyecto.
 
-### [Requerimientos Funcionales](./Requerimientos-Funcionales)
+### [Documentacion Funcional](./Documentacion-funcional)
 Aquí se detallan los requerimientos funcionales y no funcionales del sistema.
-- [Introducción](./Requerimientos-Funcionales#introduccion): Propósito y objetivos de los requerimientos.
-- [Descripción del sistema](./Requerimientos-Funcionales#descripción-del-sistema): Visión general del sistema y sus funcionalidades.
-- [Requerimientos Funcionales](./Requerimientos-Funcionales#requerimientos-funcionales): Funciones específicas que el sistema debe cumplir.
-- [Requerimientos no funcionales](./Requerimientos-Funcionales#requerimientos-no-funcionales): Requerimientos relacionados con rendimiento, usabilidad, etc.
-- [Restricciones](./Requerimientos-Funcionales#restricciones): Limitaciones tecnológicas y normativas del sistema.
-- [Validación y pruebas](./Requerimientos-Funcionales#validación-y-pruebas): Estrategias para validar y probar el cumplimiento de los requerimientos.
-- [Cronograma de implementación](./Requerimientos-Funcionales#cronograma-de-implementación): Fechas clave y plan de entrega de funcionalidades.
+- [Introducción](./Documentacion-funcional#introduccion): Propósito y objetivos de los requerimientos.
+- [Descripción del sistema](./Documentacion-funcional#descripción-del-sistema): Visión general del sistema y sus funcionalidades.
+- [Requerimientos Funcionales](./Documentacion-funcional#Documentacion-funcional): Funciones específicas que el sistema debe cumplir.
+- [Requerimientos no funcionales](./Documentacion-funcional#requerimientos-no-funcionales): Requerimientos relacionados con rendimiento, usabilidad, etc.
+- [Restricciones](./Documentacion-funcional#restricciones): Limitaciones tecnológicas y normativas del sistema.
+- [Validación y pruebas](./Documentacion-funcional#validación-y-pruebas): Estrategias para validar y probar el cumplimiento de los requerimientos.
+- [Cronograma de implementación](./Documentacion-funcional#cronograma-de-implementación): Fechas clave y plan de entrega de funcionalidades.
 
 ### [Documentación Técnica](./Documentacion-Tecnica)
 La documentación técnica proporciona los detalles clave sobre la arquitectura, base de datos, API, y más.
