@@ -1,4 +1,4 @@
 ## Requerimientos Funcionales
 
 - [Introducción](./Home)
-- [Documentacion Tecnica](./Documentacion Tecnica)
+- [Documentacion Tecnica](./Documentacion-Tecnica)
