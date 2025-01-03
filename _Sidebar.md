@@ -16,5 +16,5 @@
 - [Requerimientos Funcionales](./Requerimientos-Funcionales#requerimientos-funcionales)
 - [Requerimientos no funcionales](./Requerimientos-Funcionales#requerimientos-no-funcionales)
 - [Restricciones](./Requerimientos-Funcionales#restricciones)
-- [Validación y pruebas](./Requerimientos-Funcionales#validacion-y-pruebas)
-- [Cronograma de implementación](./Requerimientos-Funcionales#cronograma-de-implementacion)
+- [Validación y pruebas](./Requerimientos-Funcionales#validación-y-pruebas)
+- [Cronograma de implementación](./Requerimientos-Funcionales#cronograma-de-implementación)
