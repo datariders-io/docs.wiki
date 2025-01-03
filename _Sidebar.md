@@ -1,10 +1,6 @@
-# Sidebar de la Wiki
-
-Este archivo define la estructura de navegación de la wiki para facilitar el acceso a las diferentes secciones.
-
 ## Requerimientos Funcionales
 
-- [Introducción](./Introduccion)
+- [Introducción](./Home)
   - [Objetivo del documento](./Objetivo-del-documento)
   - [Alcance del proyecto](./Alcance-del-proyecto)
   - [Definición de términos](./Definicion-de-terminos)
