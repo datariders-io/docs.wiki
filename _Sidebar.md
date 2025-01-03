@@ -1,4 +1,4 @@
 ## [Introducción](./Home)
 ## [Documentacion Tecnica](./Documentacion-Tecnica)
-  ### [Arquitectura](./arquitectura)
+- [Arquitectura](./arquitectura)
 ## [Requerimientos funcionales](./Requerimientos-funcionales)
