@@ -4,7 +4,7 @@ Este archivo define la estructura de navegación de la wiki para facilitar el ac
 
 ## [Introducción](./Introduccion/Home)
 ## [Documentación Técnica](./Documentacion-Tecnica)
-- [Arquitectura](./Documentacion-Tecnica/Arquitectura)
+- [Arquitectura](./Documentacion-tecnica#arquitectura-del-sistema)
 - [Otras Secciones](./Documentacion-Tecnica/Otras-secciones)
 ## [Requerimientos funcionales](./Requerimientos-Funcionales/Requerimientos)
 - [Requerimientos no funcionales](./Requerimientos-Funcionales/Requerimientos-no-funcionales)
