@@ -1,7 +1,7 @@
 # Requerimientos Funcionales
 
 ## Introducción
-- [Objetivo del documento](#Objetivo del documento)
+- [Objetivo del documento](#objetivo-del-documento)
 - [Alcance del proyecto](#alcance-del-proyecto)
 - [Definición de términos](#definicion-de-terminos)
 
