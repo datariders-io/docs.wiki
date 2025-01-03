@@ -12,7 +12,7 @@
 - [Mantenimiento y actualizaciones](./Documentacion-Tecnica#mantenimiento-y-actualizaciones)
 ## [Requerimientos Funcionales](./Requerimientos-Funcionales)
 - [Introducción](./Requerimientos-Funcionales#introduccion)
-- [Descripción del sistema](./Requerimientos-Funcionales#descripcion-del-sistema)
+- [Descripción del sistema](./Requerimientos-Funcionales#descripción-del-sistema)
 - [Requerimientos Funcionales](./Requerimientos-Funcionales#requerimientos-funcionales)
 - [Requerimientos no funcionales](./Requerimientos-Funcionales#requerimientos-no-funcionales)
 - [Restricciones](./Requerimientos-Funcionales#restricciones)
