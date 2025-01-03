@@ -1,6 +1,6 @@
 ## [Introducción](./Home)
 ## [Documentación Técnica](./Documentacion-Tecnica)
-- [Introducción](./Documentacion-Tecnica#introduccion)
+- [Introducción](./Documentacion-Tecnica#introducción)
 - [Arquitectura del sistema](./Documentacion-Tecnica#arquitectura-del-sistema)
 - [Detalles de la base de datos](./Documentacion-Tecnica#detalles-de-la-base-de-datos)
 - [API](./Documentacion-Tecnica#api)
