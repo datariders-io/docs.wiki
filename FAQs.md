@@ -1,0 +1,1 @@
+¡Gracias por ser parte de este proyecto! Si tienes preguntas o sugerencias, no dudes en abrir un issue en el repositorio principal.
