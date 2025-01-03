@@ -9,7 +9,23 @@ Descripción general del sistema desde una perspectiva técnica.
 
 ## Arquitectura del sistema
 #### **Diagrama de arquitectura:**
-Diagramas detallados de la arquitectura general del sistema, mostrando los componentes y cómo interactúan entre sí.
+Diagramas detallados de la arquitectura general del sistema, mostrando los componentes y cómo interactúan entre sí. Por ejemplo
+```mermaid
+    graph LR
+        A[Cliente] -->|Solicita datos| B[API Gateway]
+        B --> C[Servicio de Autenticación]
+        B --> D[Microservicio 1]
+        B --> E[Microservicio 2]
+        D --> F[Base de Datos]
+        E --> G[Base de Datos]
+        C --> H[Base de Datos de Usuarios]
+        F --> I[Almacenamiento]
+        G --> I[Almacenamiento]
+        H --> J[Servicios Externos]
+        
+        classDef default fill:#f9f,stroke:#333,stroke-width:4px;
+        class A,B,C,D,E,F,G,H,I,J fill:#ccf,stroke:#333,stroke-width:2px;
+```
 
 #### **Tecnologías utilizadas:**
 Descripción de las tecnologías que se usarán (lenguajes de programación, bases de datos, frameworks, herramientas de desarrollo, etc.).
@@ -17,10 +33,88 @@ Descripción de las tecnologías que se usarán (lenguajes de programación, bas
 #### **Patrones de diseño:**
 Cualquier patrón arquitectónico o de diseño que se siga (por ejemplo, MVC, Microservicios, etc.).
 
+```mermaid
+classDiagram
+    class Usuario {
+        +int id
+        +string name
+        +string email
+        +date createdAt
+        +void register()
+        +void login()
+    }
+
+    class Pedido {
+        +int id
+        +date orderDate
+        +float totalAmount
+        +void addItem(Producto p)
+        +void removeItem(Producto p)
+        +float calculateTotal()
+    }
+
+    class Producto {
+        +int id
+        +string name
+        +float price
+        +int stock
+        +void updateStock(int quantity)
+    }
+
+    Usuario "1" --> "0..*" Pedido : places
+    Pedido "0..*" --> "1..*" Producto : contains
+
+```
+
+```mermaid
+    sequenceDiagram
+        participant U as Usuario
+        participant P as Pedido
+        participant Pr as Producto
+        participant DB as Base de Datos
+
+        U->>P: Crear pedido()
+        P->>U: Confirmar creación de pedido
+        U->>P: Añadir producto a pedido()
+        P->>Pr: Verificar disponibilidad()
+        Pr->>DB: Consultar stock
+        DB->>Pr: Devolver cantidad disponible
+        Pr->>P: Devolver disponibilidad
+        P->>U: Confirmar producto añadido
+        U->>P: Finalizar pedido()
+        P->>DB: Calcular total y guardar pedido
+        DB->>P: Confirmación de pedido guardado
+        P->>U: Confirmar pedido finalizado
+```
 
 ## Detalles de la base de datos
 #### **Modelo de datos:**
 Diagramas ER (Entidad-Relación) o cualquier otro modelo que describa cómo se estructuran los datos.
+```mermaid
+    erDiagram
+        USERS {
+            int id PK
+            string name
+            string email
+            date created_at
+        }
+        
+        ORDERS {
+            int id PK
+            date order_date
+            float total_amount
+            int user_id FK
+        }
+        
+        PRODUCTS {
+            int id PK
+            string name
+            float price
+        }
+
+        USERS ||--o| ORDERS: "places"
+        ORDERS ||--|{ PRODUCTS: "contains"
+```
 
 #### **Esquemas de base de datos:**
 Definición de tablas, relaciones, restricciones, claves primarias, foráneas, índices, etc.
