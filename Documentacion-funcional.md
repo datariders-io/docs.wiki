@@ -1,4 +1,4 @@
-# Requerimientos funcionales
+# Documentación funcional
 ## Introducción
 #### **Objetivo del documento:**
 Explicación del propósito de la documentación y qué se espera lograr.
@@ -16,7 +16,7 @@ Breve descripción general del sistema o producto que se desarrollará.
 #### **Actores del sistema:**
 Identificación de los usuarios, roles o sistemas que interactúan con el producto.
 
-## Requerimientos Funcionales
+## Especificaciones Funcionales
 #### **Descripción detallada de las funciones:**
 Lista de todas las funcionalidades que el sistema debe cumplir, desglosadas de manera clara y detallada.
 
@@ -29,7 +29,7 @@ Descripción de interfaces y puntos de integración con otras aplicaciones o sis
 #### **Requisitos de seguridad:**
 Qué controles de seguridad deben implementarse para proteger los datos o evitar accesos no autorizados.
 
-## Requerimientos no funcionales
+## Especificaciones no funcionales
 #### **Rendimiento:**
 Especificaciones de tiempos de respuesta, capacidad de carga, concurrencia, etc.
 
