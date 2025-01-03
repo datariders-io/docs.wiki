@@ -6,14 +6,6 @@ Explicación del propósito y uso del documento de detalles técnicos.
 #### **Resumen del sistema:**
 Descripción general del sistema desde una perspectiva técnica.
 
-## Detalles de la base de datos
-#### **Modelo de datos:**
-Diagramas ER (Entidad-Relación) o cualquier otro modelo que describa cómo se estructuran los datos.
-
-#### **Esquemas de base de datos:**
-Definición de tablas, relaciones, restricciones, claves primarias, foráneas, índices, etc.
-
-
 ## API
 #### **Especificación de API:**
 Detalles de las APIs que el sistema ofrece o consume, incluyendo los endpoints, métodos HTTP, formatos de datos y ejemplos de solicitudes y respuestas.
