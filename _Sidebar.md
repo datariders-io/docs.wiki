@@ -1,7 +1,3 @@
-# Sidebar de la Wiki
-
-Este archivo define la estructura de navegación de la wiki para facilitar el acceso a las diferentes secciones.
-
 ## [Introducción](./Introduccion/Home)
 ## [Documentación Técnica](./Documentacion-Tecnica)
 - [Introducción - Detalles Técnicos](./Documentacion-Tecnica#introduccion---detalles-tecnicos)
@@ -12,7 +8,7 @@ Este archivo define la estructura de navegación de la wiki para facilitar el ac
 - [Seguridad](./Documentacion-Tecnica#seguridad)
 - [Rendimiento y escalabilidad](./Documentacion-Tecnica#rendimiento-y-escalabilidad)
 - [Manejo de errores y excepciones](./Documentacion-Tecnica#manejo-de-errores-y-excepciones)
-- [Plan de implementación](./Documentacion-Tecnica#plan-de-implementacion)
+- [Plan de implementación](./Documentacion-Tecnica#plan-de-implementación)
 - [Mantenimiento y actualizaciones](./Documentacion-Tecnica#mantenimiento-y-actualizaciones)
 ## [Requerimientos funcionales](./Requerimientos-Funcionales/Requerimientos)
 
