@@ -11,20 +11,18 @@ Descripción general del sistema desde una perspectiva técnica.
 #### **Diagrama de arquitectura:**
 Diagramas detallados de la arquitectura general del sistema, mostrando los componentes y cómo interactúan entre sí. Por ejemplo
 ```mermaid
-    graph LR
-        A[Cliente] -->|Solicita datos| B[API Gateway]
-        B --> C[Servicio de Autenticación]
-        B --> D[Microservicio 1]
-        B --> E[Microservicio 2]
-        D --> F[Base de Datos]
-        E --> G[Base de Datos]
-        C --> H[Base de Datos de Usuarios]
-        F --> I[Almacenamiento]
-        G --> I[Almacenamiento]
-        H --> J[Servicios Externos]
-        
-        classDef default fill:#f9f,stroke:#333,stroke-width:4px;
-        class A,B,C,D,E,F,G,H,I,J fill:#ccf,stroke:#333,stroke-width:2px;
+    architecture-beta
+        group api(logos:aws-lambda)[API]
+
+        service db(logos:aws-aurora)[Database] in api
+        service disk1(logos:aws-glacier)[Storage] in api
+        service disk2(logos:aws-s3)[Storage] in api
+        service server(logos:aws-ec2)[Server] in api
+
+        db:L -- R:server
+        disk1:T -- B:server
+        disk2:T -- B:db
+
 ```
 
 #### **Tecnologías utilizadas:**
